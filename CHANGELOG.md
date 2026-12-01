@@ -1,3 +1,10 @@
+## [1.57.53](https://github.com/adobe/helix-importer-ui/compare/v1.57.52...v1.57.53) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update external fixes ([#629](https://github.com/adobe/helix-importer-ui/issues/629)) ([4417e18](https://github.com/adobe/helix-importer-ui/commit/4417e18534ad1ceb133c0f94936a93838a85a43e))
+
 ## [1.57.52](https://github.com/adobe/helix-importer-ui/compare/v1.57.51...v1.57.52) (2026-12-01)
 
 
