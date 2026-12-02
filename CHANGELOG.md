@@ -1,3 +1,101 @@
+## [1.57.54](https://github.com/adobe/helix-importer-ui/compare/v1.57.53...v1.57.54) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.16 ([#630](https://github.com/adobe/helix-importer-ui/issues/630)) ([243edae](https://github.com/adobe/helix-importer-ui/commit/243edaef1c624475d637eb6e53c95e528958ef06))
+
+## [1.57.53](https://github.com/adobe/helix-importer-ui/compare/v1.57.52...v1.57.53) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update external fixes ([#629](https://github.com/adobe/helix-importer-ui/issues/629)) ([4417e18](https://github.com/adobe/helix-importer-ui/commit/4417e18534ad1ceb133c0f94936a93838a85a43e))
+
+## [1.57.52](https://github.com/adobe/helix-importer-ui/compare/v1.57.51...v1.57.52) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.15 ([#628](https://github.com/adobe/helix-importer-ui/issues/628)) ([15b0d41](https://github.com/adobe/helix-importer-ui/commit/15b0d4104b23695edd7f270fcc6252efb2660b4d))
+
+## [1.57.51](https://github.com/adobe/helix-importer-ui/compare/v1.57.50...v1.57.51) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.14 ([#627](https://github.com/adobe/helix-importer-ui/issues/627)) ([f2d312f](https://github.com/adobe/helix-importer-ui/commit/f2d312fb9831399f33345aff1113117d01a630e2))
+
+## [1.57.50](https://github.com/adobe/helix-importer-ui/compare/v1.57.49...v1.57.50) (2026-11-27)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.13 ([#626](https://github.com/adobe/helix-importer-ui/issues/626)) ([28581ef](https://github.com/adobe/helix-importer-ui/commit/28581ef8258cd2309e8961c2e1c3f449b3a1dc2a))
+
+## [1.57.49](https://github.com/adobe/helix-importer-ui/compare/v1.57.48...v1.57.49) (2026-11-25)
+
+
+### Bug Fixes
+
+* **deps:** update adobe fixes ([#625](https://github.com/adobe/helix-importer-ui/issues/625)) ([e91a0ca](https://github.com/adobe/helix-importer-ui/commit/e91a0ca89d1d4bef198d25111eb53fefd75e57af))
+
+## [1.57.48](https://github.com/adobe/helix-importer-ui/compare/v1.57.47...v1.57.48) (2026-11-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.10 ([#624](https://github.com/adobe/helix-importer-ui/issues/624)) ([cacf846](https://github.com/adobe/helix-importer-ui/commit/cacf84655b0e7574bc6de48ea58620afeb87cc21))
+
+## [1.57.47](https://github.com/adobe/helix-importer-ui/compare/v1.57.46...v1.57.47) (2026-11-23)
+
+
+### Bug Fixes
+
+* **deps:** update external fixes ([#619](https://github.com/adobe/helix-importer-ui/issues/619)) ([7a55b6e](https://github.com/adobe/helix-importer-ui/commit/7a55b6eb4376cfdb7d88095b48cbf1030c718859))
+
+## [1.57.46](https://github.com/adobe/helix-importer-ui/compare/v1.57.45...v1.57.46) (2026-11-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-importer to v3.4.159 ([#623](https://github.com/adobe/helix-importer-ui/issues/623)) ([4ee0719](https://github.com/adobe/helix-importer-ui/commit/4ee0719e31fffbad1b65484c6ec24ed2bc6a66f1))
+
+## [1.57.45](https://github.com/adobe/helix-importer-ui/compare/v1.57.44...v1.57.45) (2026-11-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.8 ([#622](https://github.com/adobe/helix-importer-ui/issues/622)) ([e90ba38](https://github.com/adobe/helix-importer-ui/commit/e90ba384b14f0e1d718ad8688757100e7647e60a))
+
+## [1.57.44](https://github.com/adobe/helix-importer-ui/compare/v1.57.43...v1.57.44) (2026-11-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.7 ([#621](https://github.com/adobe/helix-importer-ui/issues/621)) ([5ee7714](https://github.com/adobe/helix-importer-ui/commit/5ee77144ea3f7841f4cff7d7f47de904e93b877b))
+
+## [1.57.43](https://github.com/adobe/helix-importer-ui/compare/v1.57.42...v1.57.43) (2026-11-18)
+
+
+### Bug Fixes
+
+* **deps:** update adobe fixes ([#620](https://github.com/adobe/helix-importer-ui/issues/620)) ([08862d4](https://github.com/adobe/helix-importer-ui/commit/08862d49297166cd071140aedac13bbd9ee9b624))
+
+## [1.57.42](https://github.com/adobe/helix-importer-ui/compare/v1.57.41...v1.57.42) (2026-11-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.5 ([#618](https://github.com/adobe/helix-importer-ui/issues/618)) ([59dd4b6](https://github.com/adobe/helix-importer-ui/commit/59dd4b636b94667caae7ed2b799210176990a776))
+
+## [1.57.41](https://github.com/adobe/helix-importer-ui/compare/v1.57.40...v1.57.41) (2026-11-14)
+
+
+### Bug Fixes
+
+* **deps:** update adobe fixes ([#617](https://github.com/adobe/helix-importer-ui/issues/617)) ([e5cc9b4](https://github.com/adobe/helix-importer-ui/commit/e5cc9b43bbda27b14a44dc2e87b44919487871fe))
+
 ## [1.57.40](https://github.com/adobe/helix-importer-ui/compare/v1.57.39...v1.57.40) (2026-11-12)
 
 
