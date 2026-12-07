@@ -1,7 +1,7 @@
 {
   "name": "@adobe/helix-importer-ui",
   "description": "helix-importer-ui",
-  "version": "1.57.54",
+  "version": "1.57.55",
   "type": "module",
   "packageManager": "npm@10.9.10",
   "scripts": {
@@ -17,7 +17,7 @@
     "semantic-release": "semantic-release"
   },
   "dependencies": {
-    "@adobe/helix-html-pipeline": "6.33.16",
+    "@adobe/helix-html-pipeline": "6.33.18",
     "@adobe/helix-importer": "3.4.160",
     "@adobe/helix-importer-jcr-packaging": "2.0.16",
     "@spectrum-web-components/bundle": "1.12.6",
