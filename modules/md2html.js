@@ -64,7 +64,7 @@ const decode = (uri) => {
 const linkKey = (node) => JSON.stringify([
   decode(node.properties?.href || ''),
   node.properties?.title || '',
-  normalizeWhitespace(textOf(node)),
+  normalizeAlt(textOf(node)),
 ]);
 
 /**
