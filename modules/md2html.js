@@ -37,11 +37,11 @@ const walk = (node, fn) => {
 };
 
 /**
- * Collapse whitespace in an image alt text
- * @param {string} [alt] - The alt text
- * @returns {string} The normalized alt text
+ * Collapse whitespace in a string
+ * @param {string} [text] - The text
+ * @returns {string} The normalized text
  */
-const normalizeAlt = (alt) => (alt || '').replace(/\s+/g, ' ').trim();
+const normalizeWhitespace = (text) => (text || '').replace(/\s+/g, ' ').trim();
 
 /**
  * Decode a URI, returning it unchanged if it is malformed
@@ -64,7 +64,7 @@ const decode = (uri) => {
 const linkKey = (node) => JSON.stringify([
   decode(node.properties?.href || ''),
   node.properties?.title || '',
-  normalizeAlt(textOf(node)),
+  normalizeWhitespace(textOf(node)),
 ]);
 
 /**
@@ -134,7 +134,7 @@ function md2htmlInternal(md, da = false, sourceHtml = '') {
     if (images.length === source.images.length) {
       images.forEach((img, i) => {
         const { dataFocalX, dataFocalY, alt } = source.images[i];
-        const sameAlt = normalizeAlt(alt) === normalizeAlt(img.properties.alt);
+        const sameAlt = normalizeWhitespace(alt) === normalizeWhitespace(img.properties.alt);
         if (dataFocalX != null && dataFocalY != null && sameAlt) {
           img.properties.dataFocalX = dataFocalX;
           img.properties.dataFocalY = dataFocalY;
