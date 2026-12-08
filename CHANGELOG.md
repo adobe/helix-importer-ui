@@ -1,3 +1,11 @@
+## [1.57.56](https://github.com/adobe/helix-importer-ui/compare/v1.57.55...v1.57.56) (2026-12-08)
+
+
+### Bug Fixes
+
+* **da:** preserve data-edit-as image links and focal points in DA export ([#616](https://github.com/adobe/helix-importer-ui/issues/616)) ([514834e](https://github.com/adobe/helix-importer-ui/commit/514834e4edbc3cf52e211a2979d88c7b0226ff43))
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.33.18 ([#632](https://github.com/adobe/helix-importer-ui/issues/632)) ([8322c66](https://github.com/adobe/helix-importer-ui/commit/8322c661bb15b115948642eea7e6ca59485b3546))
+
 ## [1.57.55](https://github.com/adobe/helix-importer-ui/compare/v1.57.54...v1.57.55) (2026-12-02)
 
 
