@@ -3,7 +3,7 @@
   "description": "helix-importer-ui",
   "version": "1.57.58",
   "type": "module",
-  "packageManager": "npm@10.9.10",
+  "packageManager": "npm@10.9.11",
   "scripts": {
     "test": "c8 mocha",
     "clean": "rm -fr ./js/dist",
@@ -23,13 +23,13 @@
     "@spectrum-web-components/bundle": "1.12.6",
     "@spectrum-web-components/icons-workflow": "1.12.6",
     "buffer": "6.0.3",
-    "hast-util-from-html": "2.0.3",
-    "hast-util-to-html": "9.0.6",
+    "hast-util-from-html": "2.1.0",
+    "hast-util-to-html": "9.0.7",
     "jszip": "3.10.2",
     "parcel": "2.16.4",
     "path-browserify": "1.0.1",
     "unified": "11.0.5",
-    "ws": "8.23.0"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@adobe/eslint-config-helix": "3.0.35",
