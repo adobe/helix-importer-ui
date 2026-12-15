@@ -1,3 +1,10 @@
+## [1.57.59](https://github.com/adobe/helix-importer-ui/compare/v1.57.58...v1.57.59) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-html-pipeline to v6.34.0 ([#636](https://github.com/adobe/helix-importer-ui/issues/636)) ([6afc3bb](https://github.com/adobe/helix-importer-ui/commit/6afc3bb49e074e27ce18e7324589d97e62e67b03))
+
 ## [1.57.58](https://github.com/adobe/helix-importer-ui/compare/v1.57.57...v1.57.58) (2026-12-10)
 
 
