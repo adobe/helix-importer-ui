@@ -1,3 +1,10 @@
+## [1.57.62](https://github.com/adobe/helix-importer-ui/compare/v1.57.61...v1.57.62) (2026-12-18)
+
+
+### Bug Fixes
+
+* update authoring labels for Experience Workspace branding ([#639](https://github.com/adobe/helix-importer-ui/issues/639)) ([de27cf4](https://github.com/adobe/helix-importer-ui/commit/de27cf45184e5305b311b8b90ec120acdc477348))
+
 ## [1.57.61](https://github.com/adobe/helix-importer-ui/compare/v1.57.60...v1.57.61) (2026-12-18)
 
 
