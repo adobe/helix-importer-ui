@@ -1,3 +1,10 @@
+## [1.57.66](https://github.com/adobe/helix-importer-ui/compare/v1.57.65...v1.57.66) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ws to v8.23.4 [security] ([#643](https://github.com/adobe/helix-importer-ui/issues/643)) ([1ba4450](https://github.com/adobe/helix-importer-ui/commit/1ba4450059ae8122a7147d791c314458d5793dfa))
+
 ## [1.57.65](https://github.com/adobe/helix-importer-ui/compare/v1.57.64...v1.57.65) (2026-12-30)
 
 
